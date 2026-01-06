@@ -1,0 +1,17 @@
+# Node
+node_modules/
+node_modules copy/
+
+# Environment files
+.env
+
+# Build folders
+build/
+dist/
+
+# Copies / backups (DO NOT PUSH)
+frontend_copy/
+backend copy/
+
+# System files
+.DS_Store
